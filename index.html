@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zenith AI Mentor — Your Personal AI Study Companion</title>
+  <meta name="description" content="Zenith AI Mentor is a calm, intelligent AI-powered study companion that helps students plan, track, and achieve academic goals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     BACKGROUND ORBS
+═══════════════════════════════════════ -->
+<div class="bg-orb bg-orb-1"></div>
+<div class="bg-orb bg-orb-2"></div>
+<div class="bg-orb bg-orb-3"></div>
+
+<!-- ═══════════════════════════════════════
+     LANDING PAGE
+═══════════════════════════════════════ -->
+<div id="landing-page">
+  <nav class="landing-nav">
+    <a class="logo" href="#">
+      <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#4f8ef7"/>
+            <stop offset="100%" stop-color="#8b5cf6"/>
+          </linearGradient>
+        </defs>
+        <circle cx="20" cy="20" r="18" fill="url(#logoGrad)" opacity="0.15"/>
+        <circle cx="20" cy="20" r="18" stroke="url(#logoGrad)" stroke-width="1.5"/>
+        <path d="M12 22c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="20" cy="18" r="3" fill="url(#logoGrad)"/>
+        <path d="M20 26v-4M17 29h6" stroke="url(#logoGrad)" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M20 10V7M24 11.5l2-2M16 11.5l-2-2" stroke="url(#logoGrad)" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">Zenith AI</span>
+    </a>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" onclick="openAuth('login')">Sign In</button>
+      <button class="btn btn-primary" onclick="openAuth('signup')">Get Started</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-badge">✦ AI-Powered Study Intelligence</div>
+    <h1>Your Personal AI Mentor<br/><span class="gradient-text">for Focused Success</span></h1>
+    <p>Study smarter, not harder. Zenith AI adapts to your pace, builds your plans, and keeps you motivated — every single day.</p>
+    <div class="hero-cta">
+      <button class="btn btn-primary btn-large" onclick="openAuth('signup')">🚀 Start Your Journey</button>
+      <button class="btn btn-ghost btn-large" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">See Features</button>
+    </div>
+  </section>
+
+  <!-- Hero Mockup -->
+  <div class="hero-visual">
+    <div class="hero-mockup">
+      <div class="mockup-bar">
+        <div class="mockup-dot"></div><div class="mockup-dot"></div><div class="mockup-dot"></div>
+      </div>
+      <div class="mockup-chat">
+        <div class="mockup-msg">
+          <div class="mockup-avatar">🧠</div>
+          <div class="mockup-bubble">Good morning! I've analysed your schedule and prepared an optimized study plan for Physics and Math today. Ready to begin? ✨</div>
+        </div>
+        <div class="mockup-msg user">
+          <div class="mockup-avatar">👤</div>
+          <div class="mockup-bubble">Yes! I have an exam in 3 days. Help me focus</div>
+        </div>
+        <div class="mockup-msg">
+          <div class="mockup-avatar">🧠</div>
+          <div class="mockup-bubble">Perfect. Switching to <strong>Exam Mode</strong> 🎯 – I'll intensify your plan, cut review cycles to 25 min, and send you today's priority topics right now...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="section-label">Capabilities</div>
+    <h2 class="section-title">Everything you need to <span class="gradient-text">excel</span></h2>
+    <p class="section-subtitle">Seven intelligent systems working together to make you unstoppable.</p>
+    <div class="features-grid">
+      <div class="feature-card glass-card" style="animation-delay:0s">
+        <div class="feature-icon blue">🧠</div>
+        <h3>AI Mentor Chat</h3>
+        <p>Chat with an intelligent mentor that remembers context, adapts responses, and teaches like a real expert teacher.</p>
+      </div>
+      <div class="feature-card glass-card" style="animation-delay:0.1s">
+        <div class="feature-icon purple">📚</div>
+        <h3>Multi-Subject Planner</h3>
+        <p>Add subjects and get AI-generated daily plans, weekly roadmaps and priority topics — all in one clean view.</p>
+      </div>
+      <div class="feature-card glass-card" style="animation-delay:0.2s">
+        <div class="feature-icon green">🧬</div>
+        <h3>Adaptive Intelligence</h3>
+        <p>Daily check-ins track your progress, mood, and difficulty. The AI adapts tomorrow's plan automatically.</p>
+      </div>
+      <div class="feature-card glass-card" style="animation-delay:0.3s">
+        <div class="feature-icon orange">📊</div>
+        <h3>Performance Dashboard</h3>
+        <p>Visual progress rings, streak counters, focus scores, and subject-wise analytics updated in real time.</p>
+      </div>
+      <div class="feature-card glass-card" style="animation-delay:0.4s">
+        <div class="feature-icon blue">🏆</div>
+        <h3>Rewards & Gamification</h3>
+        <p>Earn XP, level up from Beginner to Master, unlock badges and get personalized motivational messages.</p>
+      </div>
+      <div class="feature-card glass-card" style="animation-delay:0.5s">
+        <div class="feature-icon purple">🧘</div>
+        <h3>Smart Study Modes</h3>
+        <p>Deep Focus (Pomodoro), Revision, Exam Blitz, and Relaxed modes — each with its own timer and AI tone.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section">
+    <div class="section-label">Process</div>
+    <h2 class="section-title">Three steps to <span class="gradient-text">transform</span> your study</h2>
+    <p class="section-subtitle">Get up and running in under 2 minutes.</p>
+    <div class="steps-grid">
+      <div class="step-card glass-card">
+        <div class="step-number">1</div>
+        <h3>Set Up Your Profile</h3>
+        <p>Create an account, add your subjects, and tell Zenith your goals and current level.</p>
+      </div>
+      <div class="step-card glass-card">
+        <div class="step-number">2</div>
+        <h3>Get Your AI Plan</h3>
+        <p>Zenith generates a personalized daily and weekly study plan tailored to your exact needs.</p>
+      </div>
+      <div class="step-card glass-card">
+        <div class="step-number">3</div>
+        <h3>Study, Track & Level Up</h3>
+        <p>Complete sessions, earn XP, track your progress, and let the AI continuously adapt your path.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="section-label">Student Reviews</div>
+    <h2 class="section-title">Loved by <span class="gradient-text">ambitious learners</span></h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card glass-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Zenith completely changed how I study. The AI actually understands what I need and adapts every day. My grades jumped by 30% in one month."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background:linear-gradient(135deg,#4f8ef7,#8b5cf6);color:white">A</div>
+          <div><div class="testimonial-name">Arjun Mehta</div><div class="testimonial-role">Engineering Student, IIT Delhi</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card glass-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The Pomodoro timer + AI combo is genius. I stay focused for hours. The gamification keeps me coming back every single day."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background:linear-gradient(135deg,#10b981,#4f8ef7);color:white">S</div>
+          <div><div class="testimonial-name">Sofia Chen</div><div class="testimonial-role">Pre-Med Student, UCLA</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card glass-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"I used to feel overwhelmed with 6 subjects. Now I have a clear plan for each one and the AI answers all my doubt questions instantly."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background:linear-gradient(135deg,#8b5cf6,#f59e0b);color:white">R</div>
+          <div><div class="testimonial-name">Riya Sharma</div><div class="testimonial-role">Class XII, CBSE Board</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-box glass-card">
+      <h2>Ready to unlock your <span class="gradient-text">full potential?</span></h2>
+      <p>Join thousands of students already studying smarter with Zenith AI Mentor.</p>
+      <button class="btn btn-primary btn-large" onclick="openAuth('signup')">🚀 Start Free — No Credit Card Needed</button>
+    </div>
+  </section>
+
+  <footer class="landing-footer">
+    © 2025 Zenith AI Mentor. Built with ❤️ for ambitious learners.
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════════
+     AUTH MODAL
+═══════════════════════════════════════ -->
+<div class="modal-overlay hidden" id="auth-overlay" onclick="if(event.target===this)closeAuth()">
+  <div class="modal" id="auth-modal">
+    <div class="modal-header">
+      <svg class="modal-logo" width="48" height="48" viewBox="0 0 40 40" fill="none">
+        <defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4f8ef7"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient></defs>
+        <circle cx="20" cy="20" r="18" fill="url(#lg2)" opacity="0.15"/>
+        <circle cx="20" cy="20" r="18" stroke="url(#lg2)" stroke-width="1.5"/>
+        <path d="M12 22c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="url(#lg2)" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="20" cy="18" r="3" fill="url(#lg2)"/>
+        <path d="M20 26v-4M17 29h6" stroke="url(#lg2)" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M20 10V7M24 11.5l2-2M16 11.5l-2-2" stroke="url(#lg2)" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <h2 id="auth-title">Welcome to Zenith</h2>
+      <p id="auth-subtitle">Your AI mentor awaits</p>
+    </div>
+    <div class="auth-tabs">
+      <div class="auth-tab active" id="tab-login" onclick="switchAuthTab('login')">Sign In</div>
+      <div class="auth-tab" id="tab-signup" onclick="switchAuthTab('signup')">Sign Up</div>
+    </div>
+    <div id="auth-form-login">
+      <div class="form-group">
+        <label class="form-label">Username</label>
+        <input class="input" id="login-user" type="text" placeholder="Enter your username" autocomplete="username"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <input class="input" id="login-pass" type="password" placeholder="Enter your password" autocomplete="current-password"/>
+      </div>
+      <button class="btn btn-primary w-full" style="justify-content:center;margin-top:8px" onclick="handleLogin()">Sign In →</button>
+      <div class="form-error hidden" id="login-error"></div>
+    </div>
+    <div id="auth-form-signup" class="hidden">
+      <div class="form-group">
+        <label class="form-label">Full Name</label>
+        <input class="input" id="signup-name" type="text" placeholder="Your full name"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Username</label>
+        <input class="input" id="signup-user" type="text" placeholder="Choose a username" autocomplete="username"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <input class="input" id="signup-pass" type="password" placeholder="Create a password (min 6 chars)" autocomplete="new-password"/>
+      </div>
+      <button class="btn btn-primary w-full" style="justify-content:center;margin-top:8px" onclick="handleSignup()">Create Account →</button>
+      <div class="form-error hidden" id="signup-error"></div>
+    </div>
+  </div>
+</div>
+
+<!-- API Key Modal -->
+<div class="modal-overlay hidden" id="api-overlay">
+  <div class="modal api-modal">
+    <div class="modal-header">
+      <div style="font-size:40px;margin-bottom:12px">🔑</div>
+      <h2>Connect Groq AI</h2>
+      <p>Enter your Groq API key to unlock all AI features</p>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Groq API Key</label>
+      <input class="input" id="api-key-input" type="password" placeholder="gsk_..."/>
+    </div>
+    <button class="btn btn-primary w-full" style="justify-content:center;margin-top:8px" onclick="saveApiKey()">Activate AI Features →</button>
+    <p class="api-help" style="margin-top:14px;font-size:12px;color:var(--text-muted);text-align:center">
+      Get your free key at <a href="https://console.groq.com/keys" target="_blank" style="color:var(--accent-blue)">console.groq.com</a> → Create API Key
+    </p>
+    <button class="btn btn-ghost w-full" style="justify-content:center;margin-top:8px;font-size:13px" onclick="skipApiKey()">Skip for now (AI features disabled)</button>
+  </div>
+</div>
+
+<!-- Daily Check-In Modal -->
+<div class="modal-overlay hidden" id="checkin-overlay">
+  <div class="modal checkin-modal" style="max-width:520px">
+    <div class="modal-header">
+      <div style="font-size:36px;margin-bottom:12px">🌅</div>
+      <h2>Daily Check-In</h2>
+      <p>Help your AI mentor adapt your plan for today</p>
+    </div>
+    <div id="checkin-step-1" class="checkin-step">
+      <div class="form-group">
+        <label class="form-label">How much did you complete yesterday? (0–100%)</label>
+        <div style="display:flex;align-items:center;gap:12px">
+          <input type="range" id="checkin-completion" min="0" max="100" value="70" class="slider" oninput="document.getElementById('completion-val').textContent=this.value+'%'" style="flex:1;accent-color:var(--accent-blue)"/>
+          <span id="completion-val" style="color:var(--accent-blue);font-weight:700;width:40px">70%</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">How difficult did it feel?</label>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+          <button class="difficulty-btn active-diff" data-val="easy" onclick="selectDifficulty(this)">😊 Easy</button>
+          <button class="difficulty-btn" data-val="medium" onclick="selectDifficulty(this)">😐 Medium</button>
+          <button class="difficulty-btn" data-val="hard" onclick="selectDifficulty(this)">😓 Hard</button>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">What's your mood today?</label>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
+          <button class="mood-btn" data-val="terrible" onclick="selectMood(this)">😞</button>
+          <button class="mood-btn" data-val="low" onclick="selectMood(this)">😕</button>
+          <button class="mood-btn active-mood" data-val="neutral" onclick="selectMood(this)">😐</button>
+          <button class="mood-btn" data-val="good" onclick="selectMood(this)">😊</button>
+          <button class="mood-btn" data-val="great" onclick="selectMood(this)">🤩</button>
+        </div>
+      </div>
+      <button class="btn btn-primary w-full" style="justify-content:center;margin-top:8px" onclick="submitCheckin()">Adapt My Plan →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     MAIN APP
+═══════════════════════════════════════ -->
+<div id="main-app" class="hidden">
+  <!-- Sidebar -->
+  <aside id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+          <defs><linearGradient id="lg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4f8ef7"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient></defs>
+          <circle cx="20" cy="20" r="18" fill="url(#lg3)" opacity="0.15"/>
+          <circle cx="20" cy="20" r="18" stroke="url(#lg3)" stroke-width="1.5"/>
+          <path d="M12 22c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="url(#lg3)" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20" cy="18" r="3" fill="url(#lg3)"/>
+          <path d="M20 26v-4M17 29h6" stroke="url(#lg3)" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Zenith AI</span>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Main</div>
+      <button class="nav-item active" id="nav-dashboard" onclick="switchView('dashboard')"><span class="nav-icon">🏠</span> Dashboard</button>
+      <button class="nav-item" id="nav-chat" onclick="switchView('chat')"><span class="nav-icon">🧠</span> AI Mentor Chat</button>
+      <button class="nav-item" id="nav-planner" onclick="switchView('planner')"><span class="nav-icon">📚</span> Study Planner</button>
+      <div class="nav-section-label">Insights</div>
+      <button class="nav-item" id="nav-performance" onclick="switchView('performance')"><span class="nav-icon">📊</span> Performance</button>
+      <button class="nav-item" id="nav-rewards" onclick="switchView('rewards')"><span class="nav-icon">🏆</span> Rewards</button>
+      <div class="nav-section-label">Tools</div>
+      <button class="nav-item" id="nav-modes" onclick="switchView('modes')"><span class="nav-icon">🧘</span> Study Modes</button>
+      <button class="nav-item" id="nav-history" onclick="switchView('history')"><span class="nav-icon">📂</span> History</button>
+    </nav>
+    <div class="sidebar-xp">
+      <div class="xp-label">
+        <span class="xp-level" id="sb-level">Beginner</span>
+        <span class="xp-pts" id="sb-xp">0 XP</span>
+      </div>
+      <div class="xp-bar-bg"><div class="xp-bar-fill" id="sb-xp-bar" style="width:0%"></div></div>
+    </div>
+    <div class="sidebar-profile">
+      <div class="profile-avatar" id="sb-avatar">Z</div>
+      <div class="profile-info">
+        <div class="profile-name" id="sb-name">User</div>
+        <div class="profile-sub" id="sb-streak">🔥 0 day streak</div>
+      </div>
+      <button class="logout-btn" onclick="handleLogout()" title="Sign Out">⏻</button>
+    </div>
+  </aside>
+
+  <!-- Content Area -->
+  <main id="content-area">
+
+    <!-- ── DASHBOARD ── -->
+    <section class="view active" id="view-dashboard">
+      <div class="motivation-banner" id="motivation-banner">
+        <div class="banner-icon">✨</div>
+        <div class="banner-text">
+          <h4 id="banner-greeting">Good morning!</h4>
+          <p id="banner-msg">Loading your personalized message...</p>
+        </div>
+        <button class="btn btn-ghost" style="font-size:12px;padding:8px 14px" onclick="refreshMotivation()">Refresh</button>
+      </div>
+      <div class="dashboard-grid">
+        <div class="stat-card glass-card">
+          <div class="stat-icon">📈</div>
+          <div class="stat-value gradient-text" id="stat-completion">0%</div>
+          <div class="stat-label">Overall Completion</div>
+          <div class="stat-change up" id="stat-completion-chg">↑ Getting started</div>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-icon">🔥</div>
+          <div class="stat-value gradient-text" id="stat-streak">0</div>
+          <div class="stat-label">Day Streak</div>
+          <div class="stat-change" id="stat-streak-chg" style="color:var(--text-muted)">Keep it going!</div>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-icon">🎯</div>
+          <div class="stat-value gradient-text" id="stat-focus">0</div>
+          <div class="stat-label">Focus Score</div>
+          <div class="stat-change up" id="stat-focus-chg">↑ Sessions logged</div>
+        </div>
+        <div class="stat-card glass-card">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-value gradient-text" id="stat-xp">0</div>
+          <div class="stat-label">Total XP</div>
+          <div class="stat-change up">↑ Keep earning!</div>
+        </div>
+      </div>
+      <div class="dashboard-lower">
+        <div class="glass-card" style="padding:24px">
+          <div class="card-title">⚡ Quick Actions</div>
+          <div class="quick-actions">
+            <button class="quick-action-btn" onclick="switchView('chat')">
+              <span class="quick-action-icon">🧠</span>
+              <span class="quick-action-label">Ask Mentor</span>
+              <span class="quick-action-sub">Chat with AI</span>
+            </button>
+            <button class="quick-action-btn" onclick="switchView('planner')">
+              <span class="quick-action-icon">📚</span>
+              <span class="quick-action-label">Study Plan</span>
+              <span class="quick-action-sub">View subjects</span>
+            </button>
+            <button class="quick-action-btn" onclick="switchView('modes')">
+              <span class="quick-action-icon">⏱️</span>
+              <span class="quick-action-label">Start Session</span>
+              <span class="quick-action-sub">Focus timer</span>
+            </button>
+            <button class="quick-action-btn" onclick="openCheckin()">
+              <span class="quick-action-icon">🌅</span>
+              <span class="quick-action-label">Check In</span>
+              <span class="quick-action-sub">Daily update</span>
+            </button>
+          </div>
+        </div>
+        <div class="glass-card" style="padding:24px">
+          <div class="card-title">🕐 Recent Activity</div>
+          <div id="activity-feed">
+            <div class="activity-item">
+              <div class="activity-dot" style="background:var(--accent-blue)"></div>
+              <div><div class="activity-text">Welcome to Zenith AI Mentor!</div><div class="activity-time">Just now</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CHAT ── -->
+    <section class="view" id="view-chat">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar">🧠</div>
+          <div>
+            <div class="chat-ai-name">Zenith AI Mentor</div>
+            <div class="chat-ai-status"><div class="status-dot"></div> Ready to help</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <select class="chat-mode-select" id="chat-mode-select" onchange="updateChatMode()">
+            <option value="default">🧠 Mentor Mode</option>
+            <option value="focus">🎯 Deep Focus</option>
+            <option value="exam">⚡ Exam Mode</option>
+            <option value="revision">📖 Revision</option>
+            <option value="relaxed">🌿 Relaxed</option>
+          </select>
+          <button class="btn btn-ghost" style="font-size:12px;padding:8px 14px" onclick="clearChat()">Clear Chat</button>
+        </div>
+      </div>
+      <div class="chat-messages" id="chat-messages">
+        <div class="message" id="welcome-msg">
+          <div class="msg-avatar">🧠</div>
+          <div class="msg-content">
+            <div class="msg-bubble">Hello! I'm <strong>Zenith</strong>, your personal AI mentor. I'm here to help you study smarter, build great habits, and achieve your goals.<br/><br/>You can ask me anything — from <em>"explain this concept"</em> to <em>"create a study plan for my exam"</em> or even <em>"I feel unmotivated today"</em>. I adapt to you. 🌟</div>
+            <div class="msg-time">Now</div>
+          </div>
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <div class="chat-suggestions" id="chat-suggestions">
+          <div class="suggestion-chip" onclick="sendSuggestion(this)">Create a study plan for me</div>
+          <div class="suggestion-chip" onclick="sendSuggestion(this)">I feel distracted, help me focus</div>
+          <div class="suggestion-chip" onclick="sendSuggestion(this)">Explain a concept simply</div>
+          <div class="suggestion-chip" onclick="sendSuggestion(this)">Motivate me</div>
+        </div>
+        <div class="chat-input-box">
+          <textarea class="chat-textarea" id="chat-input" placeholder="Ask your AI mentor anything..." rows="1" onkeydown="handleChatKey(event)" oninput="autoResizeTextarea(this)"></textarea>
+          <button class="send-btn" id="send-btn" onclick="sendMessage()">➤</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PLANNER ── -->
+    <section class="view" id="view-planner">
+      <div class="page-header">
+        <h2>📚 Study Planner</h2>
+        <p>Add your subjects and let AI build your personalised roadmap</p>
+      </div>
+      <div class="subject-input-row">
+        <input class="input" id="subject-input" placeholder="Add a subject (e.g. Mathematics, Physics...)" onkeydown="if(event.key==='Enter')addSubject()" style="max-width:400px"/>
+        <button class="btn btn-primary" onclick="addSubject()">+ Add Subject</button>
+        <button class="btn btn-ghost" onclick="generateAllPlans()" id="gen-all-btn">🤖 Generate All Plans</button>
+      </div>
+      <div class="subjects-grid" id="subjects-grid">
+        <div class="empty-state">
+          <div class="empty-state-icon">📖</div>
+          <p>No subjects yet. Add your first subject above to get started!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PERFORMANCE ── -->
+    <section class="view" id="view-performance">
+      <div class="page-header">
+        <h2>📊 Performance Dashboard</h2>
+        <p>Track your progress across all subjects and sessions</p>
+      </div>
+      <div class="perf-grid">
+        <div class="glass-card ring-container">
+          <svg class="ring-svg" width="160" height="160" viewBox="0 0 160 160">
+            <defs>
+              <linearGradient id="ringGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#4f8ef7"/>
+                <stop offset="100%" stop-color="#8b5cf6"/>
+              </linearGradient>
+            </defs>
+            <circle class="ring-track" cx="80" cy="80" r="68" stroke-width="10"/>
+            <circle class="ring-fill" id="perf-ring" cx="80" cy="80" r="68" stroke-width="10" stroke-dasharray="427" stroke-dashoffset="427"/>
+          </svg>
+          <div class="ring-center-text">
+            <div class="ring-value gradient-text" id="ring-value">0%</div>
+            <div class="ring-label">Overall Progress</div>
+          </div>
+        </div>
+        <div>
+          <div class="stat-row">
+            <div class="mini-stat glass-card">
+              <div class="mini-stat-value gradient-text" id="perf-streak">0</div>
+              <div class="mini-stat-label">🔥 Day Streak</div>
+            </div>
+            <div class="mini-stat glass-card">
+              <div class="mini-stat-value gradient-text" id="perf-sessions">0</div>
+              <div class="mini-stat-label">⏱️ Sessions</div>
+            </div>
+            <div class="mini-stat glass-card">
+              <div class="mini-stat-value gradient-text" id="perf-xp">0</div>
+              <div class="mini-stat-label">⭐ Total XP</div>
+            </div>
+          </div>
+          <div class="glass-card subject-bars">
+            <div class="card-title">Subject Progress</div>
+            <div id="subject-progress-bars">
+              <p style="color:var(--text-muted);font-size:14px">Add subjects in the Study Planner to see progress here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card" style="padding:24px">
+        <div class="card-title">📅 Weekly Activity</div>
+        <canvas id="weekly-chart" height="120" style="width:100%"></canvas>
+      </div>
+    </section>
+
+    <!-- ── REWARDS ── -->
+    <section class="view" id="view-rewards">
+      <div class="page-header">
+        <h2>🏆 Rewards & Achievements</h2>
+        <p>Level up, earn badges, and celebrate your progress</p>
+      </div>
+      <div class="rewards-top">
+        <div class="glass-card level-card">
+          <span class="level-badge-icon" id="reward-level-icon">🌱</span>
+          <div class="level-name gradient-text" id="reward-level-name">Beginner</div>
+          <div class="level-sub" id="reward-level-sub">Just starting your journey</div>
+          <div class="level-xp-bar"><div class="level-xp-fill" id="reward-xp-fill" style="width:0%"></div></div>
+          <div class="level-xp-text" id="reward-xp-text">0 / 200 XP to next level</div>
+        </div>
+        <div class="glass-card xp-history" style="padding:24px">
+          <div class="card-title">⭐ XP History</div>
+          <div id="xp-history-list">
+            <div style="color:var(--text-muted);font-size:14px;padding:20px 0">Complete tasks to earn XP and see your history here!</div>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card" style="padding:24px">
+        <div class="card-title">🎖️ Badges</div>
+        <div class="badges-grid" id="badges-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── STUDY MODES ── -->
+    <section class="view" id="view-modes">
+      <div class="page-header">
+        <h2>🧘 Study Modes</h2>
+        <p>Choose your focus style and start a timed session</p>
+      </div>
+      <div class="modes-grid">
+        <div class="mode-card glass-card" id="mode-focus" onclick="selectMode('focus')" style="--mode-color:rgba(79,142,247,0.08)">
+          <span class="mode-emoji">🎯</span>
+          <div class="mode-name">Deep Focus</div>
+          <div class="mode-desc">Intense focused study with Pomodoro cycles. Best for learning new material.</div>
+          <div class="mode-stats">
+            <div class="mode-stat">Work: <span>25 min</span></div>
+            <div class="mode-stat">Break: <span>5 min</span></div>
+          </div>
+        </div>
+        <div class="mode-card glass-card" id="mode-revision" onclick="selectMode('revision')" style="--mode-color:rgba(16,185,129,0.08)">
+          <span class="mode-emoji">📖</span>
+          <div class="mode-name">Revision Mode</div>
+          <div class="mode-desc">Shorter cycles for revising topics you already know. Reinforce memory.</div>
+          <div class="mode-stats">
+            <div class="mode-stat">Work: <span>20 min</span></div>
+            <div class="mode-stat">Break: <span>7 min</span></div>
+          </div>
+        </div>
+        <div class="mode-card glass-card" id="mode-exam" onclick="selectMode('exam')" style="--mode-color:rgba(239,68,68,0.08)">
+          <span class="mode-emoji">⚡</span>
+          <div class="mode-name">Exam Blitz</div>
+          <div class="mode-desc">Maximum intensity for exam prep. Longer sessions, shorter breaks.</div>
+          <div class="mode-stats">
+            <div class="mode-stat">Work: <span>45 min</span></div>
+            <div class="mode-stat">Break: <span>5 min</span></div>
+          </div>
+        </div>
+        <div class="mode-card glass-card" id="mode-relaxed" onclick="selectMode('relaxed')" style="--mode-color:rgba(139,92,246,0.08)">
+          <span class="mode-emoji">🌿</span>
+          <div class="mode-name">Relaxed Learning</div>
+          <div class="mode-desc">Gentle pacing for exploratory learning. Ideal for creative subjects.</div>
+          <div class="mode-stats">
+            <div class="mode-stat">Work: <span>15 min</span></div>
+            <div class="mode-stat">Break: <span>10 min</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card timer-section">
+        <svg width="0" height="0">
+          <defs>
+            <linearGradient id="timerGradient" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#4f8ef7"/>
+              <stop offset="100%" stop-color="#8b5cf6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="timer-ring-container">
+          <svg class="timer-svg" width="200" height="200" viewBox="0 0 200 200">
+            <circle class="timer-track" cx="100" cy="100" r="88"/>
+            <circle class="timer-fill" id="timer-ring" cx="100" cy="100" r="88" stroke-dasharray="553" stroke-dashoffset="0"/>
+          </svg>
+          <div class="timer-inner">
+            <div class="timer-display" id="timer-display">25:00</div>
+            <div class="timer-phase" id="timer-phase">Deep Focus</div>
+          </div>
+        </div>
+        <div class="timer-controls">
+          <button class="timer-btn primary" id="timer-start-btn" onclick="toggleTimer()">▶ Start</button>
+          <button class="timer-btn ghost" onclick="resetTimer()">↺ Reset</button>
+          <button class="timer-btn ghost" onclick="skipPhase()">⏭ Skip</button>
+        </div>
+        <div class="session-info" id="session-info">Session 1 of 4 · 0 sessions completed today</div>
+      </div>
+    </section>
+
+    <!-- ── HISTORY ── -->
+    <section class="view" id="view-history">
+      <div class="page-header">
+        <h2>📂 History & Memory</h2>
+        <p>Review past conversations and study plans</p>
+      </div>
+      <div class="history-tabs">
+        <button class="history-tab active" id="htab-chat" onclick="switchHistoryTab('chat')">💬 Chat History</button>
+        <button class="history-tab" id="htab-plans" onclick="switchHistoryTab('plans')">📋 Study Plans</button>
+        <button class="history-tab" id="htab-sessions" onclick="switchHistoryTab('sessions')">⏱️ Sessions</button>
+      </div>
+      <div id="history-chat-content">
+        <div class="chat-history-list" id="chat-history-list">
+          <p style="color:var(--text-muted);font-size:14px;padding:20px 0">No chat history yet. Start a conversation with your AI mentor!</p>
+        </div>
+      </div>
+      <div id="history-plans-content" class="hidden">
+        <div id="plans-history-list">
+          <p style="color:var(--text-muted);font-size:14px;padding:20px 0">No saved plans yet. Generate a study plan to see it here.</p>
+        </div>
+      </div>
+      <div id="history-sessions-content" class="hidden">
+        <div id="sessions-history-list">
+          <p style="color:var(--text-muted);font-size:14px;padding:20px 0">No study sessions recorded yet. Use Study Modes to start tracking.</p>
+        </div>
+      </div>
+      <div style="margin-top:32px;padding-top:24px;border-top:1px solid var(--border-glass)">
+        <button class="btn btn-danger" onclick="confirmClearHistory()">🗑 Clear All History</button>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+<script src="chat.js"></script>
+<script src="planner.js"></script>
+<script src="dashboard.js"></script>
+<script src="modes.js"></script>
+<script src="history.js"></script>
+</body>
+</html>
